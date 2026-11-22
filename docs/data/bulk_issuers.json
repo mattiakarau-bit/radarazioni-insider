@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-15T05:40:59+00:00",
+  "updated_utc": "2026-11-22T05:44:07+00:00",
   "issuers": [
     {
       "cik": 1072627,
@@ -16532,6 +16532,40 @@
       "radar_score": null
     },
     {
+      "cik": 740806,
+      "company": "F&M BANK CORP",
+      "symbol": "fmbm",
+      "exchange": "NYSE",
+      "events": 238,
+      "last_filed": "2026-06-22",
+      "quarters": [
+        "2021q1",
+        "2021q2",
+        "2021q3",
+        "2021q4",
+        "2022q1",
+        "2022q2",
+        "2022q3",
+        "2022q4",
+        "2023q1",
+        "2023q2",
+        "2023q3",
+        "2023q4",
+        "2024q1",
+        "2024q2",
+        "2024q3",
+        "2024q4",
+        "2025q1",
+        "2025q2",
+        "2025q3",
+        "2025q4",
+        "2026q1",
+        "2026q2"
+      ],
+      "status": "in_verifica",
+      "radar_score": null
+    },
+    {
       "cik": 1828972,
       "company": "BuzzFeed, Inc.",
       "symbol": "BZFD",
@@ -18372,22 +18406,6 @@
       "symbol": "DSM",
       "exchange": "NYSE",
       "events": 12,
-      "last_filed": "2026-06-09",
-      "quarters": [
-        "2024q4",
-        "2025q2",
-        "2025q4",
-        "2026q2"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
-      "cik": 1847064,
-      "company": "PSQ Holdings, Inc.",
-      "symbol": "PSQH",
-      "exchange": "NYSE",
-      "events": 8,
       "last_filed": "2026-06-09",
       "quarters": [
         "2024q4",
@@ -21087,6 +21105,25 @@
         "2021q4",
         "2022q2",
         "2026q1",
+        "2026q2"
+      ],
+      "status": "in_verifica",
+      "radar_score": null
+    },
+    {
+      "cik": 1832487,
+      "company": "Guerrilla RF, Inc.",
+      "symbol": "GUER",
+      "exchange": "Nasdaq",
+      "events": 20,
+      "last_filed": "2026-05-19",
+      "quarters": [
+        "2022q3",
+        "2023q1",
+        "2023q2",
+        "2024q2",
+        "2024q3",
+        "2024q4",
         "2026q2"
       ],
       "status": "in_verifica",
@@ -36891,22 +36928,6 @@
       "radar_score": null
     },
     {
-      "cik": 1817004,
-      "company": "NEXTNRG, INC.",
-      "symbol": "NXXT",
-      "exchange": "Nasdaq",
-      "events": 18,
-      "last_filed": "2025-09-22",
-      "quarters": [
-        "2021q4",
-        "2022q2",
-        "2024q2",
-        "2025q3"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 910406,
       "company": "HAIN CELESTIAL GROUP INC",
       "symbol": "HAIN",
@@ -41346,19 +41367,6 @@
       "radar_score": null
     },
     {
-      "cik": 1964979,
-      "company": "ALLURION TECHNOLOGIES, INC.",
-      "symbol": "ALUR",
-      "exchange": "NYSE",
-      "events": 2,
-      "last_filed": "2025-05-21",
-      "quarters": [
-        "2025q2"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 71829,
       "company": "NPK International Inc.",
       "symbol": "NPKI",
@@ -44892,20 +44900,6 @@
       "radar_score": null
     },
     {
-      "cik": 1428439,
-      "company": "ROKU, INC",
-      "symbol": "ROKU",
-      "exchange": "Nasdaq",
-      "events": 2,
-      "last_filed": "2025-02-28",
-      "quarters": [
-        "2024q1",
-        "2025q1"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 56868,
       "company": "PRIMEENERGY RESOURCES CORP",
       "symbol": "PNRG",
@@ -45559,7 +45553,7 @@
       "cik": 1467858,
       "company": "General Motors Co",
       "symbol": "GM",
-      "exchange": "NYSE",
+      "exchange": "Nasdaq",
       "events": 6,
       "last_filed": "2025-01-30",
       "quarters": [
@@ -46090,20 +46084,6 @@
         "2021q4",
         "2022q2",
         "2022q3",
-        "2024q4"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
-      "cik": 1815974,
-      "company": "Anebulo Pharmaceuticals, Inc.",
-      "symbol": "ANEB",
-      "exchange": "Nasdaq",
-      "events": 5,
-      "last_filed": "2024-12-26",
-      "quarters": [
-        "2021q4",
         "2024q4"
       ],
       "status": "in_verifica",
@@ -55753,21 +55733,6 @@
       "radar_score": null
     },
     {
-      "cik": 1739174,
-      "company": "BiomX Inc.",
-      "symbol": "PHGE",
-      "exchange": "NYSE",
-      "events": 6,
-      "last_filed": "2023-05-24",
-      "quarters": [
-        "2021q3",
-        "2023q1",
-        "2023q2"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 1070494,
       "company": "ACADIA PHARMACEUTICALS INC",
       "symbol": "ACAD",
@@ -56160,20 +56125,6 @@
       "last_filed": "2023-05-10",
       "quarters": [
         "2021q4",
-        "2022q4",
-        "2023q2"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
-      "cik": 1467760,
-      "company": "Apollo Commercial Real Estate Finance, Inc.",
-      "symbol": "ARI",
-      "exchange": "NYSE",
-      "events": 2,
-      "last_filed": "2023-05-10",
-      "quarters": [
         "2022q4",
         "2023q2"
       ],
@@ -61883,19 +61834,6 @@
       "exchange": "Nasdaq",
       "events": 2,
       "last_filed": "2021-05-14",
-      "quarters": [
-        "2021q2"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
-      "cik": 1847590,
-      "company": "Bowman Consulting Group Ltd.",
-      "symbol": "BWMN",
-      "exchange": "Nasdaq",
-      "events": 1,
-      "last_filed": "2021-05-12",
       "quarters": [
         "2021q2"
       ],
