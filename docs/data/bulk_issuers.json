@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-22T05:44:07+00:00",
+  "updated_utc": "2026-11-29T05:43:16+00:00",
   "issuers": [
     {
       "cik": 1072627,
@@ -25814,6 +25814,21 @@
       "radar_score": null
     },
     {
+      "cik": 1045609,
+      "company": "Prologis, Inc.",
+      "symbol": "PLD",
+      "exchange": "NYSE",
+      "events": 3,
+      "last_filed": "2026-03-18",
+      "quarters": [
+        "2022q2",
+        "2022q4",
+        "2026q1"
+      ],
+      "status": "in_verifica",
+      "radar_score": null
+    },
+    {
       "cik": 1000697,
       "company": "WATERS CORP /DE/",
       "symbol": "WAT",
@@ -33429,26 +33444,6 @@
         "2021q4",
         "2022q3",
         "2024q1",
-        "2025q4"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
-      "cik": 944075,
-      "company": "SOCKET MOBILE, INC.",
-      "symbol": "SCKT",
-      "exchange": "Nasdaq",
-      "events": 99,
-      "last_filed": "2025-12-01",
-      "quarters": [
-        "2022q1",
-        "2023q4",
-        "2024q2",
-        "2024q3",
-        "2024q4",
-        "2025q2",
-        "2025q3",
         "2025q4"
       ],
       "status": "in_verifica",
@@ -43100,6 +43095,24 @@
       "radar_score": null
     },
     {
+      "cik": 1840780,
+      "company": "Local Bounti Corporation/DE",
+      "symbol": "LOCL",
+      "exchange": "NYSE",
+      "events": 49,
+      "last_filed": "2025-04-02",
+      "quarters": [
+        "2021q4",
+        "2022q1",
+        "2022q4",
+        "2023q4",
+        "2024q4",
+        "2025q2"
+      ],
+      "status": "in_verifica",
+      "radar_score": null
+    },
+    {
       "cik": 1826470,
       "company": "Petco Health & Wellness Company, Inc.",
       "symbol": "WOOF",
@@ -52649,20 +52662,6 @@
       "radar_score": null
     },
     {
-      "cik": 1854963,
-      "company": "SHF Holdings, Inc.",
-      "symbol": "SHFS",
-      "exchange": "Nasdaq",
-      "events": 31,
-      "last_filed": "2023-12-18",
-      "quarters": [
-        "2023q2",
-        "2023q4"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 1275617,
       "company": "COHEN & STEERS INFRASTRUCTURE FUND INC",
       "symbol": "UTF",
@@ -54412,20 +54411,6 @@
         "2022q3",
         "2022q4",
         "2023q2",
-        "2023q3"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
-      "cik": 1503802,
-      "company": "Karyopharm Therapeutics Inc.",
-      "symbol": "KPTI",
-      "exchange": "Nasdaq",
-      "events": 3,
-      "last_filed": "2023-09-12",
-      "quarters": [
-        "2021q2",
         "2023q3"
       ],
       "status": "in_verifica",
