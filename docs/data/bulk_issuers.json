@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29T05:43:16+00:00",
+  "updated_utc": "2026-12-06T14:02:11+00:00",
   "issuers": [
     {
       "cik": 1072627,
@@ -10524,27 +10524,6 @@
       "radar_score": null
     },
     {
-      "cik": 1799191,
-      "company": "Starling Oncology, Inc.",
-      "symbol": "STLN",
-      "exchange": "Nasdaq",
-      "events": 39,
-      "last_filed": "2026-08-17",
-      "quarters": [
-        "2021q4",
-        "2022q4",
-        "2023q1",
-        "2023q4",
-        "2024q4",
-        "2025q1",
-        "2026q1",
-        "2026q2",
-        "2026q3"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 103379,
       "company": "V F CORP",
       "symbol": "VFC",
@@ -15186,28 +15165,6 @@
       "radar_score": null
     },
     {
-      "cik": 1333274,
-      "company": "MERCER INTERNATIONAL INC.",
-      "symbol": "MERC",
-      "exchange": "Nasdaq",
-      "events": 81,
-      "last_filed": "2026-07-08",
-      "quarters": [
-        "2021q1",
-        "2021q4",
-        "2022q1",
-        "2024q3",
-        "2025q2",
-        "2025q3",
-        "2025q4",
-        "2026q1",
-        "2026q2",
-        "2026q3"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 1374690,
       "company": "Larimar Therapeutics, Inc.",
       "symbol": "LRMR",
@@ -15480,6 +15437,20 @@
         "2025q1",
         "2025q4",
         "2026q1",
+        "2026q3"
+      ],
+      "status": "in_verifica",
+      "radar_score": null
+    },
+    {
+      "cik": 766829,
+      "company": "H2O AMERICA",
+      "symbol": "HTO",
+      "exchange": "Nasdaq",
+      "events": 3,
+      "last_filed": "2026-07-02",
+      "quarters": [
+        "2022q4",
         "2026q3"
       ],
       "status": "in_verifica",
@@ -24471,24 +24442,6 @@
       "radar_score": null
     },
     {
-      "cik": 1716166,
-      "company": "Vivos Therapeutics, Inc.",
-      "symbol": "VVOS",
-      "exchange": "Nasdaq",
-      "events": 14,
-      "last_filed": "2026-04-02",
-      "quarters": [
-        "2021q2",
-        "2021q3",
-        "2022q2",
-        "2022q4",
-        "2023q2",
-        "2026q2"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 1494904,
       "company": "Global Indemnity Group, LLC",
       "symbol": "GBLI",
@@ -31798,30 +31751,6 @@
       "radar_score": null
     },
     {
-      "cik": 1739566,
-      "company": "Utz Brands, Inc.",
-      "symbol": "UTZ",
-      "exchange": "NYSE",
-      "events": 47,
-      "last_filed": "2026-01-06",
-      "quarters": [
-        "2021q3",
-        "2021q4",
-        "2022q1",
-        "2022q2",
-        "2022q4",
-        "2023q2",
-        "2023q4",
-        "2024q3",
-        "2025q1",
-        "2025q2",
-        "2025q4",
-        "2026q1"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 1020859,
       "company": "UNITED NATURAL FOODS INC",
       "symbol": "UNFI",
@@ -34960,20 +34889,6 @@
       "radar_score": null
     },
     {
-      "cik": 1114483,
-      "company": "Integer Holdings Corp",
-      "symbol": "ITGR",
-      "exchange": "NYSE",
-      "events": 5,
-      "last_filed": "2025-11-13",
-      "quarters": [
-        "2022q4",
-        "2025q4"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 1844452,
       "company": "Intuitive Machines, Inc.",
       "symbol": "LUNR",
@@ -36453,22 +36368,6 @@
       "events": 1,
       "last_filed": "2025-10-14",
       "quarters": [
-        "2025q4"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
-      "cik": 1041859,
-      "company": "Childrens Place, Inc.",
-      "symbol": "PLCE",
-      "exchange": "Nasdaq",
-      "events": 5,
-      "last_filed": "2025-10-09",
-      "quarters": [
-        "2022q1",
-        "2022q2",
-        "2023q3",
         "2025q4"
       ],
       "status": "in_verifica",
@@ -38378,28 +38277,6 @@
       "radar_score": null
     },
     {
-      "cik": 75252,
-      "company": "OWENS & MINOR INC/VA/",
-      "symbol": "OMI",
-      "exchange": "NYSE",
-      "events": 19,
-      "last_filed": "2025-08-14",
-      "quarters": [
-        "2021q1",
-        "2021q2",
-        "2021q3",
-        "2021q4",
-        "2022q2",
-        "2022q3",
-        "2022q4",
-        "2025q1",
-        "2025q2",
-        "2025q3"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 1597672,
       "company": "RAYONIER ADVANCED MATERIALS INC.",
       "symbol": "RYAM",
@@ -39894,6 +39771,19 @@
       "radar_score": null
     },
     {
+      "cik": 1282631,
+      "company": "NETLIST INC",
+      "symbol": "NLST",
+      "exchange": "Nasdaq",
+      "events": 1,
+      "last_filed": "2025-06-26",
+      "quarters": [
+        "2025q2"
+      ],
+      "status": "in_verifica",
+      "radar_score": null
+    },
+    {
       "cik": 1084869,
       "company": "1 800 FLOWERS COM INC",
       "symbol": "FLWS",
@@ -41155,24 +41045,6 @@
       "radar_score": null
     },
     {
-      "cik": 1096056,
-      "company": "LUXFER HOLDINGS PLC",
-      "symbol": "LXFR",
-      "exchange": "NYSE",
-      "events": 8,
-      "last_filed": "2025-05-23",
-      "quarters": [
-        "2021q4",
-        "2022q1",
-        "2022q3",
-        "2022q4",
-        "2023q4",
-        "2025q2"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 1783183,
       "company": "Phathom Pharmaceuticals, Inc.",
       "symbol": "PHAT",
@@ -41605,22 +41477,6 @@
         "2022q1",
         "2022q2",
         "2025q1",
-        "2025q2"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
-      "cik": 1351636,
-      "company": "SOUNDTHINKING, INC.",
-      "symbol": "SSTI",
-      "exchange": "Nasdaq",
-      "events": 11,
-      "last_filed": "2025-05-16",
-      "quarters": [
-        "2021q1",
-        "2021q3",
-        "2022q1",
         "2025q2"
       ],
       "status": "in_verifica",
@@ -43492,21 +43348,6 @@
         "2022q3",
         "2022q4",
         "2024q3",
-        "2025q1"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
-      "cik": 1834105,
-      "company": "IMPACT BIOMEDICAL INC.",
-      "symbol": "IBO",
-      "exchange": "NYSE",
-      "events": 8,
-      "last_filed": "2025-03-24",
-      "quarters": [
-        "2024q3",
-        "2024q4",
         "2025q1"
       ],
       "status": "in_verifica",
@@ -48908,19 +48749,6 @@
       "radar_score": null
     },
     {
-      "cik": 1396814,
-      "company": "Pacira BioSciences, Inc.",
-      "symbol": "PCRX",
-      "exchange": "Nasdaq",
-      "events": 5,
-      "last_filed": "2024-08-19",
-      "quarters": [
-        "2024q3"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
       "cik": 836690,
       "company": "INNOVATIVE SOLUTIONS & SUPPORT INC",
       "symbol": "ISSC",
@@ -51949,19 +51777,6 @@
       "exchange": "NYSE",
       "events": 1,
       "last_filed": "2024-02-22",
-      "quarters": [
-        "2024q1"
-      ],
-      "status": "in_verifica",
-      "radar_score": null
-    },
-    {
-      "cik": 1993004,
-      "company": "NorthWestern Energy Group, Inc.",
-      "symbol": "NWE",
-      "exchange": "Nasdaq",
-      "events": 1,
-      "last_filed": "2024-02-21",
       "quarters": [
         "2024q1"
       ],
